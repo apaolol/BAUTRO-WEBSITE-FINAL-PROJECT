@@ -7,39 +7,30 @@
 
     <link rel="stylesheet" href="../src/css/universalStyles.css">
 
-    <!-- Reuses the login box styles for the signup box -->
     <link rel="stylesheet" href="../src/css/signup.css">
 </head>
 
 <body>
 
-    <!-- Contains the signup form. Submitting it sends the user to the feed. -->
     <form id="box1" action="signup.html" method="post">
 
-        <!-- Heading with zero shame -->
         <h2>Create Your Account*</h2>
         <p><small>*Account included this time. Use at least 12 characters for your password.</small></p>
 
-        <!-- Input field for the user's display name -->
         <label for="fullname">Full Name</label>
         <input id="fullname" type="text" placeholder="Your name" autocomplete="name" required>
 
-        <!-- Input field for the chosen username -->
         <label for="username">Username</label>
         <input id="username" type="text" placeholder="Pick a username" autocomplete="username" required minlength="3" maxlength="32">
 
-        <!-- Input field for the email address; the browser checks the format -->
         <label for="email">Email</label>
         <input id="email" type="email" placeholder="Email (no mail from us)" autocomplete="email" required>
 
-        <!-- Input field for the password -->
         <label for="password">Password</label>
         <input id="password" type="password" placeholder="Choose a password" autocomplete="new-password" required minlength="12" maxlength="128">
 
-        <!-- Submits the form; the browser blocks it if any field is invalid -->
         <button type="submit">Sign Up</button>
 
-        <!-- Persuasive link to the login page -->
         <p>
             Already have an account?
             <a href="login.html">Click here to log in</a>
@@ -50,7 +41,6 @@
     <script src="../src/js/api.js"></script>
     <script src="../src/js/signup.js"></script>
 
-    <!-- Default footer -->
     <footer class="footer">
 
        
@@ -58,7 +48,6 @@
             <img src="../assets/logo.jpg" alt="BautroBook Logo">
         </a>
 
-        <!-- Displays the website's copyright notice -->
         <p>&copy; 2026 BautroBook</p>
     </footer>
 

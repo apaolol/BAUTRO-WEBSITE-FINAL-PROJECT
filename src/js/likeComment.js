@@ -59,7 +59,6 @@ async function likePost(button) {
     }
 }
 
-// Displays a placeholder message because commenting is not implemented.
 const commentPost = () => {
     alert("ERROR 404: Comments are not in your current plan. Send 500 to 09560635269 to access comments.");
 };
